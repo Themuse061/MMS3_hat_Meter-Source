@@ -622,7 +622,7 @@
     },
     "net_colors": {},
     "netclass_assignments": {
-      "/Power Connector/VIN_Chainbus": [
+      "/VIN_BRD": [
         "50V"
       ],
       "VIN_CHAINBUS": [
@@ -1342,7 +1342,7 @@
         "uuid": "6596548a-44e0-46d8-8624-fd71cf4a3e17"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR55",
     "variants": []
   },
   "sheets": [

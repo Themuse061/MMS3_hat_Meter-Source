@@ -7141,10 +7141,6 @@
 		(uuid "5d87fcc6-4447-4970-9e9b-142325e5248a")
 	)
 	(no_connect
-		(at 50.8 396.24)
-		(uuid "68214468-7519-44ae-9acb-1a6c4caed13f")
-	)
-	(no_connect
 		(at 97.79 81.28)
 		(uuid "73971102-8a32-4ee7-ad72-27c4403c9d93")
 	)
@@ -7287,6 +7283,16 @@
 			(type default)
 		)
 		(uuid "061f0cb7-fee5-4953-b6b1-94d9ff081701")
+	)
+	(wire
+		(pts
+			(xy 50.8 386.08) (xy 54.61 386.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07d849d1-216c-4cb4-ba34-46f1f8efe97d")
 	)
 	(wire
 		(pts
@@ -7880,16 +7886,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 386.08) (xy 53.34 386.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d91155f-2c49-44d0-b111-7af23dce7fa4")
-	)
-	(wire
-		(pts
 			(xy 267.97 162.56) (xy 267.97 180.34)
 		)
 		(stroke
@@ -8187,6 +8183,16 @@
 			(type default)
 		)
 		(uuid "5b7bda00-8cef-465a-be03-e55abc7b448c")
+	)
+	(wire
+		(pts
+			(xy 50.8 396.24) (xy 53.34 396.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d1effc9-1f76-4c83-903f-e0026442e4b7")
 	)
 	(wire
 		(pts
@@ -21150,6 +21156,16 @@
 		)
 		(uuid "06d91bda-41f9-4f2a-9775-83dd1b51439e")
 	)
+	(label "VIN_BRD"
+		(at 54.61 386.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0daeabed-0c0a-4c5e-bbf0-a38bf5a0826c")
+	)
 	(label "Volt_+"
 		(at 290.83 185.42 0)
 		(effects
@@ -21330,6 +21346,16 @@
 		)
 		(uuid "42f00adf-f621-4bb2-b89a-784a02ab8777")
 	)
+	(label "VIN_BRD"
+		(at 260.35 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4eae5067-f30e-4932-9821-72f20161594e")
+	)
 	(label "Amp_Source_+"
 		(at 492.76 238.76 180)
 		(effects
@@ -21389,6 +21415,26 @@
 			(justify right bottom)
 		)
 		(uuid "67996c83-f8c4-4180-b615-db58d56e9319")
+	)
+	(label "VIN_BRD"
+		(at 198.12 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "67a60969-d807-4feb-860e-8e9a0cf902e9")
+	)
+	(label "VIN_BRD"
+		(at 198.12 241.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6db44f2a-3993-46df-92ad-551cd8b90c53")
 	)
 	(label "Amp_+"
 		(at 104.14 214.63 0)
@@ -21469,6 +21515,16 @@
 			(justify right bottom)
 		)
 		(uuid "8f6cb492-5635-44f8-a99a-65aa4fa62f2b")
+	)
+	(label "VIN_BRD"
+		(at 459.74 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "934b7149-c309-4b91-b4a3-349e475fc392")
 	)
 	(label "Free"
 		(at 474.98 105.41 180)
@@ -21689,6 +21745,16 @@
 			(justify left bottom)
 		)
 		(uuid "fb045715-17da-4f18-9c3e-da0cd2770cff")
+	)
+	(label "VIN_BRD"
+		(at 260.35 251.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff9f9272-f356-4bb0-a749-d8cf96e193ad")
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
@@ -34347,84 +34413,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
-		(at 198.12 137.16 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "469d4110-a571-490d-9626-f0da3296bdb9")
-		(property "Reference" "#PWR083"
-			(at 198.12 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VIN_CHAINBUS"
-			(at 198.12 133.096 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 198.12 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5fd8fd35-b13a-4871-bcd6-ab9712bdb259")
-		)
-		(instances
-			(project "MMS3_hat_Meter-Source"
-				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17"
-					(reference "#PWR083")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 57.15 208.28 0)
 		(unit 1)
@@ -36786,8 +36774,8 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 459.74 171.45 0)
-		(mirror y)
+		(at 53.34 396.24 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36795,9 +36783,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6699f8e0-7d46-4e32-a878-070d9cade1e5")
-		(property "Reference" "#PWR072"
-			(at 459.74 175.26 0)
+		(uuid "67bd8eb0-c66c-4140-a6b9-35c361aa7180")
+		(property "Reference" "#PWR055"
+			(at 49.53 396.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36808,7 +36796,7 @@
 			)
 		)
 		(property "Value" "VIN_CHAINBUS"
-			(at 459.74 161.036 90)
+			(at 63.754 396.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36818,7 +36806,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 459.74 171.45 0)
+			(at 53.34 396.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36829,7 +36817,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 459.74 171.45 0)
+			(at 53.34 396.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36840,7 +36828,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 459.74 171.45 0)
+			(at 53.34 396.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36851,12 +36839,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7956bd0a-47a5-4fc0-b697-aabfa2ac76d4")
+			(uuid "972a0bce-f00d-408e-b0dc-343ace6dc709")
 		)
 		(instances
 			(project "MMS3_hat_Meter-Source"
 				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17"
-					(reference "#PWR072")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -37013,84 +37001,6 @@
 			(project "MMS3_hat_Meter-Source"
 				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17"
 					(reference "#PWR095")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 260.35 147.32 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6f97f832-10d6-4448-a493-06ee55f8c337")
-		(property "Reference" "#PWR081"
-			(at 260.35 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VIN_CHAINBUS"
-			(at 260.604 143.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 260.35 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 260.35 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 260.35 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d559cdc8-3c69-40ee-9ef9-839b55c5c117")
-		)
-		(instances
-			(project "MMS3_hat_Meter-Source"
-				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17"
-					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -47663,84 +47573,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
-		(at 260.35 251.46 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cd821277-1a8d-4b5d-8588-6d04967b3779")
-		(property "Reference" "#PWR0102"
-			(at 260.35 255.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VIN_CHAINBUS"
-			(at 260.604 247.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 260.35 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 260.35 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 260.35 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fac84efb-5163-4808-a0ac-e004a537913e")
-		)
-		(instances
-			(project "MMS3_hat_Meter-Source"
-				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17"
-					(reference "#PWR0102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,300kΩ")
 		(at 271.78 39.37 0)
 		(unit 1)
@@ -49008,84 +48840,6 @@
 			(project "MMS3_hat_Meter-Source"
 				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17"
 					(reference "R62")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 198.12 241.3 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d53bdf48-071f-4617-895f-ed9c1bd4b1b9")
-		(property "Reference" "#PWR098"
-			(at 198.12 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VIN_CHAINBUS"
-			(at 198.12 237.236 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 198.12 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f39ff321-db7a-4748-824a-df46004fecf8")
-		)
-		(instances
-			(project "MMS3_hat_Meter-Source"
-				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17"
-					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -51342,84 +51096,6 @@
 			(project "MMS3_hat_Meter-Source"
 				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17"
 					(reference "#PWR079")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 53.34 386.08 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e0c43fb5-8288-49fb-b0d2-8182de3682e9")
-		(property "Reference" "#PWR055"
-			(at 49.53 386.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VIN_CHAINBUS"
-			(at 63.754 386.08 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.34 386.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 386.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 53.34 386.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f8c052de-fb4b-4ce5-8713-05014267b638")
-		)
-		(instances
-			(project "MMS3_hat_Meter-Source"
-				(path "/6596548a-44e0-46d8-8624-fd71cf4a3e17"
-					(reference "#PWR055")
 					(unit 1)
 				)
 			)
